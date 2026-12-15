@@ -1,0 +1,7 @@
+name = "promotion"
+defaultTargets = ["Verify"]
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "Verify"
+roots = ["Reducer", "Theorems", "Counterexample", "Verify"]
